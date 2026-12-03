@@ -6,8 +6,8 @@
   <description>Deutsche Welle: DW.com - Business</description>
   <language>en</language>
   <copyright>2026 DW</copyright>
-  <pubDate>Wed, 2 Dec 2026 05:55:36 GMT</pubDate>
-  <lastBuildDate>Wed, 2 Dec 2026 05:55:36 GMT</lastBuildDate>
+  <pubDate>Thu, 3 Dec 2026 10:20:43 GMT</pubDate>
+  <lastBuildDate>Thu, 3 Dec 2026 10:20:43 GMT</lastBuildDate>
   <atom:link href="https://rss.dw.com/xml/rss-en-bus" rel="self"/>
   <image>
    <url>https://rss.dw.com/images/DW-L-RGB_whitebg.png</url>
@@ -18,6 +18,14 @@
    <height>64</height>
   </image>
   <ttl>10</ttl>
+  <item>
+   <guid isPermaLink="false">80118866</guid>
+   <pubDate>Wed, 2 Dec 2026 15:17:00 GMT</pubDate>
+   <title>Ford&#039;s long history of car production in Germany comes to an end</title>
+   <link>https://www.dw.com/en/ford-s-long-history-of-car-production-in-germany-comes-to-an-end/a-80118866?maca=en-rss-en-bus-2091-xml-mrss</link>
+   <description>US automaker Ford built cars in Cologne for nearly 100 years. By June 2028, that will end and Ford will no longer build any cars in Germany. It marks the end of an era and serves as a wake-up call.</description>
+   <category>Business</category>
+  </item>
   <item>
    <guid isPermaLink="false">80112770</guid>
    <pubDate>Wed, 2 Dec 2026 00:26:00 GMT</pubDate>
@@ -169,14 +177,6 @@
    <link>https://www.dw.com/en/is-aiib-s-complaint-mechanism-failing-affected-communities/a-79919917?maca=en-rss-en-bus-2091-xml-mrss</link>
    <description>The Asian Infrastructure Investment Bank has a grievance redress mechanism for people affected by projects it finances. But those seeking to file a complaint face significant hurdles. Critics say reforms are needed.</description>
    <category>World</category>
-  </item>
-  <item>
-   <guid isPermaLink="false">79909129</guid>
-   <pubDate>Tue, 10 Nov 2026 14:32:00 GMT</pubDate>
-   <title>Megaspeed and the battle to go high-end Nvidia chips into China</title>
-   <link>https://www.dw.com/en/megaspeed-and-the-battle-to-go-high-end-nvidia-chips-into-china/a-79909129?maca=en-rss-en-bus-2091-xml-mrss</link>
-   <description>Jensen Huang&#039;s affair with a suspected Chinese spy has shone a light on Megaspeed, the company she worked for. It is under investigation in the US for smuggling Nvidia chips into China, which it denies.</description>
-   <category>Business</category>
   </item>
  </channel>
 </rss>
