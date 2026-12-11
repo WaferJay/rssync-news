@@ -6,8 +6,8 @@
   <description>Deutsche Welle: DW.com - Europe</description>
   <language>en</language>
   <copyright>2026 DW</copyright>
-  <pubDate>Thu, 10 Dec 2026 06:19:16 GMT</pubDate>
-  <lastBuildDate>Thu, 10 Dec 2026 06:19:16 GMT</lastBuildDate>
+  <pubDate>Fri, 11 Dec 2026 01:40:52 GMT</pubDate>
+  <lastBuildDate>Fri, 11 Dec 2026 01:40:52 GMT</lastBuildDate>
   <atom:link href="https://rss.dw.com/xml/rss-en-eu" rel="self"/>
   <image>
    <url>https://rss.dw.com/images/DW-L-RGB_whitebg.png</url>
@@ -19,10 +19,18 @@
   </image>
   <ttl>10</ttl>
   <item>
+   <guid isPermaLink="false">80187046</guid>
+   <pubDate>Thu, 10 Dec 2026 09:40:00 GMT</pubDate>
+   <title>EU reaches key agreement on digital euro</title>
+   <link>https://www.dw.com/en/eu-reaches-key-agreement-on-digital-euro/a-80187046?maca=en-rss-en-eu-2092-xml-mrss</link>
+   <description>The digital euro is intended to complement cash and be Europe&#039;s response to a growing dependency on US payment systems such as Visa and MasterCard.</description>
+   <category>News</category>
+  </item>
+  <item>
    <guid isPermaLink="false">80183619</guid>
    <pubDate>Thu, 10 Dec 2026 05:46:00 GMT</pubDate>
-   <title>How Russia&#039;s war in Ukraine is changing life in Kaliningrad</title>
-   <link>https://www.dw.com/en/how-russia-s-war-in-ukraine-is-changing-life-in-kaliningrad/a-80183619?maca=en-rss-en-eu-2092-xml-mrss</link>
+   <title>How Russia&#039;s war against Ukraine is changing life in Kaliningrad</title>
+   <link>https://www.dw.com/en/how-russia-s-war-against-ukraine-is-changing-life-in-kaliningrad/a-80183619?maca=en-rss-en-eu-2092-xml-mrss</link>
    <description>Kaliningrad was long thought of as the most &quot;European&quot; part of Russia. But since Russia&#039;s full-scale invasion of Ukraine, it&#039;s become increasingly isolated. On social media, residents talk of fear and financial woes.</description>
    <category>World</category>
   </item>
@@ -169,14 +177,6 @@
    <link>https://www.dw.com/en/greece-cyprus-israel-power-cable-faces-political-and-financial-hurdles/a-80105761?maca=en-rss-en-eu-2092-xml-mrss</link>
    <description>An electricity interconnector between Greece, Cyprus and Israel promises greater energy security. But opposition from Turkey and doubts over the project&#039;s financial viability have delayed its implementation.</description>
    <category>World</category>
-  </item>
-  <item>
-   <guid isPermaLink="false">80102781</guid>
-   <pubDate>Tue, 1 Dec 2026 08:06:00 GMT</pubDate>
-   <title>France&#039;s Macron warns US President Trump not to interfere in election</title>
-   <link>https://www.dw.com/en/france-s-macron-warns-us-president-trump-not-to-interfere-in-election/a-80102781?maca=en-rss-en-eu-2092-xml-mrss</link>
-   <description>Emmanuel Macron has said the US president should not get involved in campaigning for April presidential elections. Trump has previously praised far-right candidate Marine Le Pen.</description>
-   <category>News</category>
   </item>
  </channel>
 </rss>
