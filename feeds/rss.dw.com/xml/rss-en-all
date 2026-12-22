@@ -6,8 +6,8 @@
   <description>Deutsche Welle</description>
   <language>en</language>
   <copyright>2026 DW</copyright>
-  <pubDate>Mon, 21 Dec 2026 17:59:21 GMT</pubDate>
-  <lastBuildDate>Mon, 21 Dec 2026 17:59:21 GMT</lastBuildDate>
+  <pubDate>Tue, 22 Dec 2026 06:51:25 GMT</pubDate>
+  <lastBuildDate>Tue, 22 Dec 2026 06:51:25 GMT</lastBuildDate>
   <atom:link href="https://rss.dw.com/xml/rss-en-all" rel="self"/>
   <image>
    <url>https://rss.dw.com/images/DW-L-RGB_whitebg.png</url>
@@ -18,6 +18,54 @@
    <height>64</height>
   </image>
   <ttl>10</ttl>
+  <item>
+   <guid isPermaLink="false">80273290</guid>
+   <pubDate>Tue, 22 Dec 2026 06:45:00 GMT</pubDate>
+   <title>US Congress approves restrictions on chip exports</title>
+   <link>https://www.dw.com/en/us-congress-approves-restrictions-on-chip-exports/a-80273290?maca=en-rss-en-all-1573-xml-mrss</link>
+   <description>The move aims to prevent China from accessing chips vital to the artificial intelligence industry. China called the US measures &quot;egregious,&quot; and leaders in the EU and the Netherlands were also critical of the decision.</description>
+   <category>News</category>
+  </item>
+  <item>
+   <guid isPermaLink="false">80273372</guid>
+   <pubDate>Tue, 22 Dec 2026 04:51:00 GMT</pubDate>
+   <title>Australia says &#039;offshore&#039; cybercriminals are behind series of hacks</title>
+   <link>https://www.dw.com/en/australia-says-offshore-cybercriminals-are-behind-series-of-hacks/a-80273372?maca=en-rss-en-all-1573-xml-mrss</link>
+   <description>Australian officials say the surge in hacks that have hit the country in recent weeks were the work of offshore cybercriminals chasing financial gain.</description>
+   <category>News</category>
+  </item>
+  <item>
+   <guid isPermaLink="false">80273048</guid>
+   <pubDate>Mon, 21 Dec 2026 21:39:00 GMT</pubDate>
+   <title>Iraq: Kataib Hezbollah commander killed in drone strike — reports</title>
+   <link>https://www.dw.com/en/iraq-kataib-hezbollah-commander-killed-in-drone-strike-reports/a-80273048?maca=en-rss-en-all-1573-xml-mrss</link>
+   <description>Local media reported that four charred bodies were found in a car amid reports the US may have carried out a strike in Iraq.</description>
+   <category>News</category>
+  </item>
+  <item>
+   <guid isPermaLink="false">80273094</guid>
+   <pubDate>Mon, 21 Dec 2026 20:46:00 GMT</pubDate>
+   <title>UN food agency scales up efforts to prevent famine in South Sudan</title>
+   <link>https://www.dw.com/en/un-food-agency-scales-up-efforts-to-prevent-famine-in-south-sudan/a-80273094?maca=en-rss-en-all-1573-xml-mrss</link>
+   <description>UN-backed food security experts have warned that famine could strike parts of South Sudan by the end of March. Renewed fighting, access to aid restrictions and funding cuts have deepened the country’s hunger crisis.</description>
+   <category>News</category>
+  </item>
+  <item>
+   <guid isPermaLink="false">80270065</guid>
+   <pubDate>Mon, 21 Dec 2026 20:00:00 GMT</pubDate>
+   <title>Germany: Resistance is mounting against the far-right AfD&#039;s measures</title>
+   <link>https://www.dw.com/en/germany-resistance-is-mounting-against-the-far-right-afd-s-measures/a-80270065?maca=en-rss-en-all-1573-xml-mrss</link>
+   <description>For the first time, the far-right AfD has taken control of a state government in Germany. Now, independent media, churches and local initiatives are regrouping to resist authoritarian policies.</description>
+   <category>Germany</category>
+  </item>
+  <item>
+   <guid isPermaLink="false">80272275</guid>
+   <pubDate>Mon, 21 Dec 2026 19:48:00 GMT</pubDate>
+   <title>Iceland kills two stray polar bears over public safety concerns</title>
+   <link>https://www.dw.com/en/iceland-kills-two-stray-polar-bears-over-public-safety-concerns/a-80272275?maca=en-rss-en-all-1573-xml-mrss</link>
+   <description>Icelandic authorities have killed two polar bears, believed to be a mother and her cub, following an extensive search operation. Polar bear sightings are rare in Iceland, where the animals are not native.</description>
+   <category>News</category>
+  </item>
   <item>
    <guid isPermaLink="false">80271507</guid>
    <pubDate>Mon, 21 Dec 2026 15:10:00 GMT</pubDate>
@@ -75,14 +123,6 @@
    <category>News</category>
   </item>
   <item>
-   <guid isPermaLink="false">80270065</guid>
-   <pubDate>Mon, 21 Dec 2026 11:51:00 GMT</pubDate>
-   <title>Germany: Resistance is mounting against the far-right AfD&#039;s measures</title>
-   <link>https://www.dw.com/en/germany-resistance-is-mounting-against-the-far-right-afd-s-measures/a-80270065?maca=en-rss-en-all-1573-xml-mrss</link>
-   <description>For the first time, the far-right AfD has taken control of a state government in Germany. Now, independent media, churches and local initiatives are regrouping to resist authoritarian policies.</description>
-   <category>Germany</category>
-  </item>
-  <item>
    <guid isPermaLink="false">80269751</guid>
    <pubDate>Mon, 21 Dec 2026 11:27:00 GMT</pubDate>
    <title>AfD&#039;s Alice Weidel maintains questionable China contacts — report</title>
@@ -103,7 +143,7 @@
    <pubDate>Mon, 21 Dec 2026 09:34:00 GMT</pubDate>
    <title>Germany news: One in 10 people have to work over Christmas</title>
    <link>https://www.dw.com/en/germany-news-one-in-10-people-have-to-work-over-christmas/live-80269141?maca=en-rss-en-all-1573-xml-mrss</link>
-   <description>Christmas is fast approaching, which means roughly 90% of people in Germany will have a few days off. About one in 10 will still have to clock in over the festive period, according to new statistics. DW has more.</description>
+   <description>Christmas is fast approaching, which means roughly 90% of people in Germany will have a few days off. About one in 10 will still have to clock in over the festive period, according to new statistics.</description>
    <category>News</category>
   </item>
   <item>
@@ -139,22 +179,6 @@
    <category>News</category>
   </item>
   <item>
-   <guid isPermaLink="false">80268645</guid>
-   <pubDate>Mon, 21 Dec 2026 00:21:00 GMT</pubDate>
-   <title>Gunmen kill several in shooting as Colombia sees surge in violence</title>
-   <link>https://www.dw.com/en/gunmen-kill-several-in-shooting-as-colombia-sees-surge-in-violence/a-80268645?maca=en-rss-en-all-1573-xml-mrss</link>
-   <description>Seven others were wounded when gunmen opened fire in western Colombia. President Abelardo de la Espriella has been hit with a wave of violence since taking office in August.</description>
-   <category>News</category>
-  </item>
-  <item>
-   <guid isPermaLink="false">80268491</guid>
-   <pubDate>Sun, 20 Dec 2026 21:28:00 GMT</pubDate>
-   <title>Serbia to seek international help over arms factory blast</title>
-   <link>https://www.dw.com/en/serbia-to-seek-international-help-over-arms-factory-blast/a-80268491?maca=en-rss-en-all-1573-xml-mrss</link>
-   <description>Serbia&#039;s national security council agreed to &quot;internationalize&quot; the investigation into a deadly blast at an explosives factory, amid reports that US intelligence suspects Russian sabotage.</description>
-   <category>News</category>
-  </item>
-  <item>
    <guid isPermaLink="false">80266975</guid>
    <pubDate>Sun, 20 Dec 2026 19:05:00 GMT</pubDate>
    <title>Ukrainian Holodomor survivor, 102, remembers losing family to famine</title>
@@ -168,14 +192,6 @@
    <title>Ukraine says fresh strikes on Crimean Bridge have fully cut transport</title>
    <link>https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-all-1573-xml-mrss</link>
    <description>Ukraine says its latest attacks have fully cut transport links between Russia and Russian-occupied Crimea.</description>
-   <category>News</category>
-  </item>
-  <item>
-   <guid isPermaLink="false">80268112</guid>
-   <pubDate>Sun, 20 Dec 2026 15:40:00 GMT</pubDate>
-   <title>Lebanon: Hezbollah stages large anti-government protest in Beirut</title>
-   <link>https://www.dw.com/en/lebanon-hezbollah-stages-large-anti-government-protest-in-beirut/a-80268112?maca=en-rss-en-all-1573-xml-mrss</link>
-   <description>The Iran-backed group is resisting government moves to disarm it. One person was reportedly killed and several were injured after gunfire at the end of the rally.</description>
    <category>News</category>
   </item>
   <item>
@@ -547,28 +563,12 @@
    <category>News</category>
   </item>
   <item>
-   <guid isPermaLink="false">80173387</guid>
-   <pubDate>Sat, 12 Dec 2026 08:17:00 GMT</pubDate>
-   <title>Nationalist gains in Germany and Spain embolden France&#039;s Le Pen and RN</title>
-   <link>https://www.dw.com/en/nationalist-gains-in-germany-and-spain-embolden-france-s-le-pen-and-rn/a-80173387?maca=en-rss-en-all-1573-xml-mrss</link>
-   <description>Marine Le Pen, head of the right-populist National Rally party, is topping the polls ahead of France&#039;s 2027 presidential election. What has happened to the &quot;cordon&quot; that prevented collaboration with the far right?</description>
-   <category>World</category>
-  </item>
-  <item>
    <guid isPermaLink="false">80205098</guid>
    <pubDate>Fri, 11 Dec 2026 18:36:00 GMT</pubDate>
    <title>FIFA Women&#039;s World Cup draw: USA face Sweden rematch</title>
    <link>https://www.dw.com/en/fifa-women-s-world-cup-draw-usa-face-sweden-rematch/a-80205098?maca=en-rss-en-all-1573-xml-mrss</link>
    <description>The United States have a chance for revenge against Sweden while holders Spain will play debutants Malawi. Hosts Brazil face an intriguing tie against North Korea and Germany face a challenge against Norway.</description>
    <category>Sports</category>
-  </item>
-  <item>
-   <guid isPermaLink="false">80202489</guid>
-   <pubDate>Fri, 11 Dec 2026 16:56:00 GMT</pubDate>
-   <title>EU&#039;s delayed budget showdown puts Ukraine support in &#039;limbo&#039;</title>
-   <link>https://www.dw.com/en/eu-s-delayed-budget-showdown-puts-ukraine-support-in-limbo/a-80202489?maca=en-rss-en-all-1573-xml-mrss</link>
-   <description>EU leaders had hoped to agree on the bloc&#039;s next budget before the end of the year. Now negotiations have been pushed back again, raising questions over Europe&#039;s spending priorities and future support for Ukraine.</description>
-   <category>World</category>
   </item>
   <item>
    <guid isPermaLink="false">80199242</guid>
@@ -1089,14 +1089,6 @@
    <link>https://www.dw.com/en/rule-breaking-is-contagious-and-good-examples-barely-help/a-79980025?maca=en-rss-en-all-1573-xml-mrss</link>
    <description>Seeing someone break a rule makes people more likely to break it too, a new study has found, especially when the rule-breaker is on their side politically. Watching others behave well barely made a difference.</description>
    <category>Science</category>
-  </item>
-  <item>
-   <guid isPermaLink="false">80003610</guid>
-   <pubDate>Sun, 22 Nov 2026 13:18:00 GMT</pubDate>
-   <title>COP31 climate talks end without consensus on how to fund vulnerable countries or move the world away from coal, oil and gas use</title>
-   <link>https://www.dw.com/en/cop31-climate-talks-end-without-consensus-on-how-to-fund-vulnerable-countries-or-move-the-world-away-from-coal-oil-and-gas-use/a-80003610?maca=en-rss-en-all-1573-xml-mrss</link>
-   <description>After two weeks of tough talks, the COP31 climate summit has closed without a consensus on how to quit fossil fuels or fund countries struggling to adapt to a hotter world.</description>
-   <category>Environment</category>
   </item>
  </channel>
 </rss>
