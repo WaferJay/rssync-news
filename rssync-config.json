@@ -313,6 +313,38 @@
             "url": "https://feeds.bbci.co.uk/news/wales/rss.xml",
             "rss-downloader": "default",
             "download-webpages": true
+        },
+
+        {
+            "url": "https://news.web.nhk/n-data/conf/na/rss/cat0.xml",
+            "rss-downloader": "default",
+            "download-webpages": true
+        },
+        {
+            "url": "https://news.web.nhk/n-data/conf/na/rss/cat1.xml",
+            "rss-downloader": "default",
+            "download-webpages": true
+        },
+        {
+            "url": "https://news.web.nhk/n-data/conf/na/rss/cat3.xml",
+            "rss-downloader": "default",
+            "download-webpages": true
+        },
+        {
+            "url": "https://news.web.nhk/n-data/conf/na/rss/cat4.xml",
+            "rss-downloader": "default",
+            "download-webpages": true
+        },
+        {
+            "url": "https://news.web.nhk/n-data/conf/na/rss/cat5.xml",
+            "rss-downloader": "default",
+            "download-webpages": true
+        },
+        {
+            "url": "https://news.web.nhk/n-data/conf/na/rss/cat6.xml",
+            "rss-downloader": "default",
+            "download-webpages": true
         }
+
     ]
 }
