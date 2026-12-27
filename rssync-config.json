@@ -313,6 +313,33 @@
             "url": "https://feeds.bbci.co.uk/news/wales/rss.xml",
             "rss-downloader": "default",
             "download-webpages": true
+        },
+
+        {
+            "url": "https://en.yna.co.kr/RSS/news.xml",
+            "rss-downloader": "default",
+            "download-webpages": true
+        },
+        {
+            "url": "https://en.yna.co.kr/RSS/national.xml",
+            "rss-downloader": "default",
+            "download-webpages": true
+        },
+        {
+            "url": "https://en.yna.co.kr/RSS/nk.xml",
+            "rss-downloader": "default",
+            "download-webpages": true
+        },
+        {
+            "url": "https://en.yna.co.kr/RSS/economy-finance.xml",
+            "rss-downloader": "default",
+            "download-webpages": true
+        },
+        {
+            "url": "https://en.yna.co.kr/RSS/biz.xml",
+            "rss-downloader": "default",
+            "download-webpages": true
         }
+
     ]
 }
