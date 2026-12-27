@@ -9,11 +9,19 @@
             <link>https://www.bbc.co.uk/news/uk</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 27 Dec 2026 05:11:31 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 27 Dec 2026 05:38:21 GMT</lastBuildDate>
         <atom:link href="https://feeds.bbci.co.uk/news/uk/rss.xml" rel="self" type="application/rss+xml"/>
         <copyright><![CDATA[Copyright: (C) British Broadcasting Corporation, see https://www.bbc.co.uk/usingthebbc/terms-of-use/#15metadataandrssfeeds for terms and conditions of reuse.]]></copyright>
         <language><![CDATA[en-gb]]></language>
         <ttl>15</ttl>
+        <item>
+            <title><![CDATA[England faces more water restrictions this summer unless heavy rain falls]]></title>
+            <description><![CDATA[Most of England is in drought for the second year in a row with many of the reservoirs in the south sitting at less than half full.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo#0</guid>
+            <pubDate>Sun, 27 Dec 2026 05:08:33 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5fac/live/301151e0-01b0-11f2-83aa-1be806eb3ef7.jpg"/>
+        </item>
         <item>
             <title><![CDATA[Police investigating double murderer Simon Levy over new sexual assault reports]]></title>
             <description><![CDATA[Levy, who killed two women and raped a third while on bail for other offences, was sentenced to a whole life jail term in August.]]></description>
@@ -55,10 +63,18 @@
             <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/822e/live/b4ef9960-011c-11f2-857b-116d6e26972c.jpg"/>
         </item>
         <item>
+            <title><![CDATA[The Papers: 'Pope Leo plans historic visit' and 'Russia hacks GPS of UK flights']]></title>
+            <description><![CDATA[A first look at what is dominating Sunday's front page headlines.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/c6x22ywwq58eo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c6x22ywwq58eo#0</guid>
+            <pubDate>Sun, 27 Dec 2026 00:30:37 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1db5/live/fc9b7a80-0186-11f2-9143-4faa76b4ecf1.jpg"/>
+        </item>
+        <item>
             <title><![CDATA[Heavy rain and strong winds sweep in on Boxing Day]]></title>
             <description><![CDATA[After the exceptionally mild Christmas Day, heavy rain and strong winds took hold on Boxing Day in the UK, as Simon King explains.]]></description>
             <link>https://www.bbc.co.uk/weather/articles/cq1kkelz982mo?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/weather/articles/cq1kkelz982mo#0</guid>
+            <guid isPermaLink="false">https://www.bbc.co.uk/weather/articles/cq1kkelz982mo#1</guid>
             <pubDate>Sat, 26 Dec 2026 20:38:06 GMT</pubDate>
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76c5/live/a1ede160-0111-11f2-b81a-f362390df9b6.jpg"/>
         </item>
@@ -66,17 +82,9 @@
             <title><![CDATA[Harry Potter HBO show streamed by 2.7m fans in UK as Christmas Day viewing falls on TV channels ]]></title>
             <description><![CDATA[The King's Christmas message remained a focal point of the day and was watched by at least 5 million this year across several channels.]]></description>
             <link>https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o#0</guid>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o#1</guid>
             <pubDate>Sat, 26 Dec 2026 16:34:51 GMT</pubDate>
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4688/live/6ee0ed40-0151-11f2-857b-116d6e26972c.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[The Papers: 'Pope Leo plans historic visit' and 'Russia hacks GPS of UK flights']]></title>
-            <description><![CDATA[A first look at what is dominating Sunday's front page headlines.]]></description>
-            <link>https://www.bbc.co.uk/news/articles/c6x22ywwq58eo?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c6x22ywwq58eo#1</guid>
-            <pubDate>Sun, 27 Dec 2026 00:30:37 GMT</pubDate>
-            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1db5/live/fc9b7a80-0186-11f2-9143-4faa76b4ecf1.jpg"/>
         </item>
         <item>
             <title><![CDATA[Two men die in Christmas Day house fire]]></title>
@@ -125,32 +133,6 @@
             <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c6kggn45e27xo#1</guid>
             <pubDate>Sat, 26 Dec 2026 18:27:51 GMT</pubDate>
             <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1f23/live/df698970-014a-11f2-b31d-41f86b6a9378.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Arrest after alpacas die in suspected dog attack]]></title>
-            <description><![CDATA[Three alpacas were found dead in their West Moors field on 21 December after a suspected dog attack.]]></description>
-            <link>https://www.bbc.co.uk/news/articles/cv8eew9dywgno?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cv8eew9dywgno#1</guid>
-            <pubDate>Sat, 26 Dec 2026 08:42:40 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/455c/live/2b7065b0-0104-11f2-9db5-ed6319a9baa4.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[More than 12,000 assaults on school staff in five years]]></title>
-            <description><![CDATA[More than 170 assaults resulted in injuries that required the member of staff to take at least three days off work.]]></description>
-            <link>https://www.bbc.co.uk/news/articles/c3wy02zej9ero?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c3wy02zej9ero#1</guid>
-            <pubDate>Sat, 26 Dec 2026 10:34:13 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b921/live/3a828840-00f4-11f2-bc34-a7679c1d976f.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Man dies following Christmas Day crash]]></title>
-            <description><![CDATA[The single-vehicle collision happened in Hilltown, County Down.
-
-]]></description>
-            <link>https://www.bbc.co.uk/news/articles/ck200ej69p6lo?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/ck200ej69p6lo#1</guid>
-            <pubDate>Sat, 26 Dec 2026 11:07:30 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7484/live/a073e590-762a-11f1-b976-0b9c15b0ccfc.jpg"/>
         </item>
         <item>
             <title><![CDATA[Watch: Are Boxing Day sales as popular as they used to be?]]></title>
