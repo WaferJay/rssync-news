@@ -6,8 +6,8 @@
   <description>Deutsche Welle: DW.com - Europe</description>
   <language>en</language>
   <copyright>2026 DW</copyright>
-  <pubDate>Thu, 31 Dec 2026 06:50:35 GMT</pubDate>
-  <lastBuildDate>Thu, 31 Dec 2026 06:50:35 GMT</lastBuildDate>
+  <pubDate>Thu, 31 Dec 2026 16:32:44 GMT</pubDate>
+  <lastBuildDate>Thu, 31 Dec 2026 16:32:44 GMT</lastBuildDate>
   <atom:link href="https://rss.dw.com/xml/rss-en-eu" rel="self"/>
   <image>
    <url>https://rss.dw.com/images/DW-L-RGB_whitebg.png</url>
@@ -18,6 +18,14 @@
    <height>64</height>
   </image>
   <ttl>10</ttl>
+  <item>
+   <guid isPermaLink="false">80321081</guid>
+   <pubDate>Thu, 31 Dec 2026 09:48:00 GMT</pubDate>
+   <title>Ban on Czech beer? Government looks to restrict alcohol sales</title>
+   <link>https://www.dw.com/en/ban-on-czech-beer-government-looks-to-restrict-alcohol-sales/a-80321081?maca=en-rss-en-eu-2092-xml-mrss</link>
+   <description>Drinking alcohol is part of everyday life in the Czech Republic. But given the thousands of annual alcohol-related deaths, the government wants to restrict nighttime alcohol sales. Not everyone in government agrees.</description>
+   <category>World</category>
+  </item>
   <item>
    <guid isPermaLink="false">80264754</guid>
    <pubDate>Wed, 30 Dec 2026 08:28:00 GMT</pubDate>
@@ -169,14 +177,6 @@
    <link>https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-eu-2092-xml-mrss</link>
    <description>The European Central Bank has raised its benchmark interest rates for the eurozone for the third time in 2026. It cited the &quot;energy shock that started in March&quot; amid the outbreak of conflict between Iran and the US.</description>
    <category>News</category>
-  </item>
-  <item>
-   <guid isPermaLink="false">80245135</guid>
-   <pubDate>Wed, 16 Dec 2026 20:36:00 GMT</pubDate>
-   <title>Ukraine wants to boost mobilization despite war fatigue</title>
-   <link>https://www.dw.com/en/ukraine-wants-to-boost-mobilization-despite-war-fatigue/a-80245135?maca=en-rss-en-eu-2092-xml-mrss</link>
-   <description>So far, many employed Ukrainians have been able to obtain military deferments, but the government is now tightening the criteria. Tens of thousands of men are likely to be affected.</description>
-   <category>World</category>
   </item>
  </channel>
 </rss>
